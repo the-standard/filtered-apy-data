@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T16:33:02.084Z",
+  "timestamp": "2026-12-21T23:24:43.993Z",
   "data": [
     {
       "chainId": 42161,
@@ -9,8 +9,8 @@
       "feeApr": 0,
       "rewardApr": 0,
       "lastUpdated": "2026-10-19T23:31:33.798000",
-      "token0TvlUsd": 118.9734902069043,
-      "token1TvlUsd": 1.2867135687099664,
+      "token0TvlUsd": 118.94504922433926,
+      "token1TvlUsd": 1.2864726640643778,
       "totalSupply": "1566201582",
       "rewardsDetails": []
     },
@@ -22,8 +22,8 @@
       "feeApr": 0.016665968891710348,
       "rewardApr": 0,
       "lastUpdated": "2026-10-19T23:31:33.716000",
-      "token0TvlUsd": 2712.2072838036993,
-      "token1TvlUsd": 3964.1541218357556,
+      "token0TvlUsd": 2713.7191674023625,
+      "token1TvlUsd": 3985.475547593271,
       "totalSupply": "2688559050890396213",
       "rewardsDetails": []
     },
@@ -35,8 +35,8 @@
       "feeApr": 1.5152590023161694,
       "rewardApr": 0,
       "lastUpdated": "2026-10-19T23:31:33.487000",
-      "token0TvlUsd": 17.10570321541499,
-      "token1TvlUsd": 61.20295433305515,
+      "token0TvlUsd": 17.19770720161941,
+      "token1TvlUsd": 61.11546150217892,
       "totalSupply": "4432154182743125711323",
       "rewardsDetails": []
     },
@@ -48,8 +48,8 @@
       "feeApr": 1.239833891906117,
       "rewardApr": 0,
       "lastUpdated": "2026-10-19T23:31:34.655000",
-      "token0TvlUsd": 8101.523559481748,
-      "token1TvlUsd": 6829.548685654142,
+      "token0TvlUsd": 8145.098059308778,
+      "token1TvlUsd": 6839.673176692079,
       "totalSupply": "2683586661884415831509",
       "rewardsDetails": []
     },
@@ -61,8 +61,8 @@
       "feeApr": 0.47345985365951915,
       "rewardApr": 0,
       "lastUpdated": "2026-10-19T23:31:34.626000",
-      "token0TvlUsd": 615.7137140112155,
-      "token1TvlUsd": 777.6330247772571,
+      "token0TvlUsd": 619.0253648294473,
+      "token1TvlUsd": 778.6447006838459,
       "totalSupply": "76562182502833292876",
       "rewardsDetails": []
     },
@@ -74,8 +74,8 @@
       "feeApr": 0.6843862757629726,
       "rewardApr": 0,
       "lastUpdated": "2026-10-19T23:31:33.486000",
-      "token0TvlUsd": 0.007392817491890867,
-      "token1TvlUsd": 0.17628615961610214,
+      "token0TvlUsd": 0.00743369146765594,
+      "token1TvlUsd": 0.177234324634114,
       "totalSupply": "5231652462984837366",
       "rewardsDetails": []
     }
